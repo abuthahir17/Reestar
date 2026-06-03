@@ -1,13 +1,65 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+*{
+    margin: 0;
+    padding: 0;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+nav{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+ul,li{
+    display: inline;
+    color: grey;
+}
+
+h1{
+    text-align: center;
+}
+
+.foods{
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+}
+
+.box{
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    height: 387px;
+    width: 220px;
+    display: inline-block;
+}
+
+img{
+    height: 300px;
+    width: 220px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.Contact{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.send{
+    background-color: yellow;
+    color: black;
+    width: 500px;
+}
+
+table{
+    margin: auto;
+    text-align: left;
 }
